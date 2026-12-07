@@ -1,19 +1,13 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//library-kids-data//EN
-CALSCALE:GREGORIAN
+PRODID:-//Library Kids Schedule//EN
 METHOD:PUBLISH
 X-WR-CALNAME:Library Kids Events
 X-WR-TIMEZONE:America/Los_Angeles
+CALSCALE:GREGORIAN
 BEGIN:VTIMEZONE
 TZID:America/Los_Angeles
-BEGIN:DAYLIGHT
-TZOFFSETFROM:-0800
-TZOFFSETTO:-0700
-TZNAME:PDT
-DTSTART:19700308T020000
-RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
-END:DAYLIGHT
+X-LIC-LOCATION:America/Los_Angeles
 BEGIN:STANDARD
 TZOFFSETFROM:-0700
 TZOFFSETTO:-0800
@@ -21,466 +15,516 @@ TZNAME:PST
 DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lib-kids-20261103-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261103T103000
-DTEND;TZID=America/Los_Angeles:20261103T110000
+UID:lib-kids-20261208-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261208T103000
+DTEND;TZID=America/Los_Angeles:20261208T110000
 SUMMARY:Toddler Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Storytime for toddlers
+DESCRIPTION:Toddler storytime at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261103-1030-milpitas@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261103T103000
-DTEND;TZID=America/Los_Angeles:20261103T110000
+UID:lib-kids-20261208-1030-milpitas@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261208T103000
+DTEND;TZID=America/Los_Angeles:20261208T110000
 SUMMARY:Baby Bouncers Lapsit (milpitas)
 LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
-DESCRIPTION:Baby lapsit and bouncing program
+DESCRIPTION:Baby Bouncers Lapsit for infants at Milpitas Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261103-1900-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261103T190000
-DTEND;TZID=America/Los_Angeles:20261103T193000
+UID:lib-kids-20261208-1900-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261208T190000
+DTEND;TZID=America/Los_Angeles:20261208T193000
 SUMMARY:Bedtime Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Evening bedtime storytime for families
+DESCRIPTION:Evening bedtime storytime for families at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261104-1030-central@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261104T103000
-DTEND;TZID=America/Los_Angeles:20261104T110000
+UID:lib-kids-20261209-1030-central@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261209T103000
+DTEND;TZID=America/Los_Angeles:20261209T110000
 SUMMARY:Outdoor Family Storytime (central)
 LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Outdoor storytime for the whole family
+DESCRIPTION:Outdoor family storytime at Central Park Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261104-1030-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261104T103000
-DTEND;TZID=America/Los_Angeles:20261104T110000
+UID:lib-kids-20261209-1030-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261209T103000
+DTEND;TZID=America/Los_Angeles:20261209T110000
 SUMMARY:Baby & Me Storytime (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Storytime for babies and caregivers — registration required
+DESCRIPTION:Baby & Me storytime for infants (registration required) at Nort
+ hside Branch. Registration required.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261104-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261104T103000
-DTEND;TZID=America/Los_Angeles:20261104T110000
+UID:lib-kids-20261209-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261209T103000
+DTEND;TZID=America/Los_Angeles:20261209T110000
 SUMMARY:Music & Movement (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Music and movement for toddlers
+DESCRIPTION:Music & Movement for toddlers at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261104-1100-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261104T110000
-DTEND;TZID=America/Los_Angeles:20261104T113000
+UID:lib-kids-20261209-1100-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261209T110000
+DTEND;TZID=America/Los_Angeles:20261209T113000
 SUMMARY:Baby & Me Storytime (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Storytime for babies and caregivers — registration required
+DESCRIPTION:Baby & Me storytime for infants (registration required) at Nort
+ hside Branch. Registration required.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261104-1115-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261104T111500
-DTEND;TZID=America/Los_Angeles:20261104T120000
+UID:lib-kids-20261209-1115-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261209T111500
+DTEND;TZID=America/Los_Angeles:20261209T120000
 SUMMARY:Toddler Playdate (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Toddler social play and activities
+DESCRIPTION:Toddler playdate at Northside Branch Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261104-1900-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261104T190000
-DTEND;TZID=America/Los_Angeles:20261104T193000
+UID:lib-kids-20261209-1900-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261209T190000
+DTEND;TZID=America/Los_Angeles:20261209T193000
 SUMMARY:Goodnight Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Evening goodnight storytime for families
+DESCRIPTION:Evening goodnight storytime for families at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261105-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261105T103000
-DTEND;TZID=America/Los_Angeles:20261105T110000
+UID:lib-kids-20261210-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261210T103000
+DTEND;TZID=America/Los_Angeles:20261210T110000
 SUMMARY:Baby Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Storytime for babies
+DESCRIPTION:Baby storytime at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261106-1030-central@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261106T103000
-DTEND;TZID=America/Los_Angeles:20261106T110000
+UID:lib-kids-20261211-1030-central-1@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261211T103000
+DTEND;TZID=America/Los_Angeles:20261211T110000
 SUMMARY:Outdoor Family Storytime (central)
 LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Outdoor storytime for the whole family
+DESCRIPTION:Outdoor family storytime at Central Park Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261106-1030-central-2@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261106T103000
-DTEND;TZID=America/Los_Angeles:20261106T110000
+UID:lib-kids-20261211-1030-central-2@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261211T103000
+DTEND;TZID=America/Los_Angeles:20261211T110000
 SUMMARY:Baby & Me Storytime (central)
 LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Storytime for babies and caregivers
+DESCRIPTION:Baby & Me storytime for infants and caregivers at Central Park 
+ Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261106-1030-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261106T103000
-DTEND;TZID=America/Los_Angeles:20261106T110000
+UID:lib-kids-20261211-1030-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261211T103000
+DTEND;TZID=America/Los_Angeles:20261211T110000
 SUMMARY:Family Storytime (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Family storytime — registration required
+DESCRIPTION:Family storytime (registration required) at Northside Branch Li
+ brary. Registration required.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261107-1100-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261107T110000
-DTEND;TZID=America/Los_Angeles:20261107T113000
+UID:lib-kids-20261212-1100-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T113000
 SUMMARY:Family Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Family storytime for all ages
+DESCRIPTION:Saturday family storytime at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261107-1100-milpitas@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261107T110000
-DTEND;TZID=America/Los_Angeles:20261107T113000
+UID:lib-kids-20261212-1100-milpitas@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T113000
 SUMMARY:Family Storytime (milpitas)
 LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
-DESCRIPTION:Family storytime for all ages
+DESCRIPTION:Saturday family storytime at Milpitas Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261107-1100-saratoga@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261107T110000
-DTEND;TZID=America/Los_Angeles:20261107T113000
+UID:lib-kids-20261212-1100-saratoga@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T113000
 SUMMARY:Family Storytime (saratoga)
 LOCATION:Saratoga Library\, 13650 Saratoga Ave\, Saratoga CA 95070
-DESCRIPTION:Family storytime for all ages
+DESCRIPTION:Saturday family storytime at Saratoga Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261110-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261110T103000
-DTEND;TZID=America/Los_Angeles:20261110T110000
+UID:lib-kids-20261215-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261215T103000
+DTEND;TZID=America/Los_Angeles:20261215T110000
 SUMMARY:Toddler Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Storytime for toddlers
+DESCRIPTION:Toddler storytime at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261110-1030-milpitas@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261110T103000
-DTEND;TZID=America/Los_Angeles:20261110T110000
+UID:lib-kids-20261215-1030-milpitas@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261215T103000
+DTEND;TZID=America/Los_Angeles:20261215T110000
 SUMMARY:Baby Bouncers Lapsit (milpitas)
 LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
-DESCRIPTION:Baby lapsit and bouncing program
+DESCRIPTION:Baby Bouncers Lapsit for infants at Milpitas Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261110-1900-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261110T190000
-DTEND;TZID=America/Los_Angeles:20261110T193000
+UID:lib-kids-20261215-1900-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261215T190000
+DTEND;TZID=America/Los_Angeles:20261215T193000
 SUMMARY:Bedtime Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Evening bedtime storytime for families
+DESCRIPTION:Evening bedtime storytime for families at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261112-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261112T103000
-DTEND;TZID=America/Los_Angeles:20261112T110000
-SUMMARY:Baby Storytime (cupertino)
-LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Storytime for babies
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261113-1030-central@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261113T103000
-DTEND;TZID=America/Los_Angeles:20261113T110000
+UID:lib-kids-20261216-1030-central@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261216T103000
+DTEND;TZID=America/Los_Angeles:20261216T110000
 SUMMARY:Outdoor Family Storytime (central)
 LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Outdoor storytime for the whole family
+DESCRIPTION:Outdoor family storytime at Central Park Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261113-1030-central-2@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261113T103000
-DTEND;TZID=America/Los_Angeles:20261113T110000
-SUMMARY:Baby & Me Storytime (central)
-LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Storytime for babies and caregivers
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261113-1030-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261113T103000
-DTEND;TZID=America/Los_Angeles:20261113T110000
-SUMMARY:Family Storytime (northside)
-LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Family storytime — registration required
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261114-1100-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261114T110000
-DTEND;TZID=America/Los_Angeles:20261114T113000
-SUMMARY:Family Storytime (cupertino)
-LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Family storytime for all ages
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261114-1100-milpitas@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261114T110000
-DTEND;TZID=America/Los_Angeles:20261114T113000
-SUMMARY:Family Storytime (milpitas)
-LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
-DESCRIPTION:Family storytime for all ages
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261114-1100-saratoga@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261114T110000
-DTEND;TZID=America/Los_Angeles:20261114T113000
-SUMMARY:Family Storytime (saratoga)
-LOCATION:Saratoga Library\, 13650 Saratoga Ave\, Saratoga CA 95070
-DESCRIPTION:Family storytime for all ages
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261117-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261117T103000
-DTEND;TZID=America/Los_Angeles:20261117T110000
-SUMMARY:Toddler Storytime (cupertino)
-LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Storytime for toddlers
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261117-1030-milpitas@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261117T103000
-DTEND;TZID=America/Los_Angeles:20261117T110000
-SUMMARY:Baby Bouncers Lapsit (milpitas)
-LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
-DESCRIPTION:Baby lapsit and bouncing program
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261117-1900-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261117T190000
-DTEND;TZID=America/Los_Angeles:20261117T193000
-SUMMARY:Bedtime Storytime (cupertino)
-LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Evening bedtime storytime for families
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261118-1030-central@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261118T103000
-DTEND;TZID=America/Los_Angeles:20261118T110000
-SUMMARY:Outdoor Family Storytime (central)
-LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Outdoor storytime for the whole family
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lib-kids-20261118-1030-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261118T103000
-DTEND;TZID=America/Los_Angeles:20261118T110000
+UID:lib-kids-20261216-1030-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261216T103000
+DTEND;TZID=America/Los_Angeles:20261216T110000
 SUMMARY:Baby & Me Storytime (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Storytime for babies and caregivers — registration required
+DESCRIPTION:Baby & Me storytime for infants (registration required) at Nort
+ hside Branch. Registration required.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261118-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261118T103000
-DTEND;TZID=America/Los_Angeles:20261118T110000
+UID:lib-kids-20261216-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261216T103000
+DTEND;TZID=America/Los_Angeles:20261216T110000
 SUMMARY:Music & Movement (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Music and movement for toddlers
+DESCRIPTION:Music & Movement for toddlers at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261118-1100-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261118T110000
-DTEND;TZID=America/Los_Angeles:20261118T113000
+UID:lib-kids-20261216-1100-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261216T110000
+DTEND;TZID=America/Los_Angeles:20261216T113000
 SUMMARY:Baby & Me Storytime (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Storytime for babies and caregivers — registration required
+DESCRIPTION:Baby & Me storytime for infants (registration required) at Nort
+ hside Branch. Registration required.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261118-1115-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261118T111500
-DTEND;TZID=America/Los_Angeles:20261118T120000
+UID:lib-kids-20261216-1115-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261216T111500
+DTEND;TZID=America/Los_Angeles:20261216T120000
 SUMMARY:Toddler Playdate (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Toddler social play and activities
+DESCRIPTION:Toddler playdate at Northside Branch Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261118-1900-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261118T190000
-DTEND;TZID=America/Los_Angeles:20261118T193000
+UID:lib-kids-20261216-1900-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261216T190000
+DTEND;TZID=America/Los_Angeles:20261216T193000
 SUMMARY:Goodnight Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Evening goodnight storytime for families
+DESCRIPTION:Evening goodnight storytime for families at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261119-1030-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261119T103000
-DTEND;TZID=America/Los_Angeles:20261119T110000
+UID:lib-kids-20261217-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261217T103000
+DTEND;TZID=America/Los_Angeles:20261217T110000
 SUMMARY:Baby Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Storytime for babies
+DESCRIPTION:Baby storytime at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261120-1030-central@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261120T103000
-DTEND;TZID=America/Los_Angeles:20261120T110000
+UID:lib-kids-20261218-1030-central-1@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261218T103000
+DTEND;TZID=America/Los_Angeles:20261218T110000
 SUMMARY:Outdoor Family Storytime (central)
 LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Outdoor storytime for the whole family
+DESCRIPTION:Outdoor family storytime at Central Park Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261120-1030-central-2@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261120T103000
-DTEND;TZID=America/Los_Angeles:20261120T110000
+UID:lib-kids-20261218-1030-central-2@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261218T103000
+DTEND;TZID=America/Los_Angeles:20261218T110000
 SUMMARY:Baby & Me Storytime (central)
 LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
-DESCRIPTION:Storytime for babies and caregivers
+DESCRIPTION:Baby & Me storytime for infants and caregivers at Central Park 
+ Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261120-1030-northside@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261120T103000
-DTEND;TZID=America/Los_Angeles:20261120T110000
+UID:lib-kids-20261218-1030-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261218T103000
+DTEND;TZID=America/Los_Angeles:20261218T110000
 SUMMARY:Family Storytime (northside)
 LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
-DESCRIPTION:Family storytime — registration required
+DESCRIPTION:Family storytime (registration required) at Northside Branch Li
+ brary. Registration required.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261121-1100-cupertino@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261121T110000
-DTEND;TZID=America/Los_Angeles:20261121T113000
+UID:lib-kids-20261219-1100-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T113000
 SUMMARY:Family Storytime (cupertino)
 LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
-DESCRIPTION:Family storytime for all ages
+DESCRIPTION:Saturday family storytime at Cupertino Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261121-1100-milpitas@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261121T110000
-DTEND;TZID=America/Los_Angeles:20261121T113000
+UID:lib-kids-20261219-1100-milpitas@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T113000
 SUMMARY:Family Storytime (milpitas)
 LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
-DESCRIPTION:Family storytime for all ages
+DESCRIPTION:Saturday family storytime at Milpitas Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:lib-kids-20261121-1100-saratoga@playground.local
-DTSTAMP:20261102T155709Z
-DTSTART;TZID=America/Los_Angeles:20261121T110000
-DTEND;TZID=America/Los_Angeles:20261121T113000
+UID:lib-kids-20261219-1100-saratoga@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T113000
 SUMMARY:Family Storytime (saratoga)
 LOCATION:Saratoga Library\, 13650 Saratoga Ave\, Saratoga CA 95070
-DESCRIPTION:Family storytime for all ages
+DESCRIPTION:Saturday family storytime at Saratoga Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261222-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261222T103000
+DTEND;TZID=America/Los_Angeles:20261222T110000
+SUMMARY:Toddler Storytime (cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
+DESCRIPTION:Toddler storytime at Cupertino Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261222-1030-milpitas@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261222T103000
+DTEND;TZID=America/Los_Angeles:20261222T110000
+SUMMARY:Baby Bouncers Lapsit (milpitas)
+LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
+DESCRIPTION:Baby Bouncers Lapsit for infants at Milpitas Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261222-1900-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261222T190000
+DTEND;TZID=America/Los_Angeles:20261222T193000
+SUMMARY:Bedtime Storytime (cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
+DESCRIPTION:Evening bedtime storytime for families at Cupertino Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261223-1030-central@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261223T103000
+DTEND;TZID=America/Los_Angeles:20261223T110000
+SUMMARY:Outdoor Family Storytime (central)
+LOCATION:Central Park Library\, 2635 Homestead Rd\, Santa Clara CA 95051
+DESCRIPTION:Outdoor family storytime at Central Park Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261223-1030-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261223T103000
+DTEND;TZID=America/Los_Angeles:20261223T110000
+SUMMARY:Baby & Me Storytime (northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
+DESCRIPTION:Baby & Me storytime for infants (registration required) at Nort
+ hside Branch. Registration required.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261223-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261223T103000
+DTEND;TZID=America/Los_Angeles:20261223T110000
+SUMMARY:Music & Movement (cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
+DESCRIPTION:Music & Movement for toddlers at Cupertino Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261223-1100-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261223T110000
+DTEND;TZID=America/Los_Angeles:20261223T113000
+SUMMARY:Baby & Me Storytime (northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
+DESCRIPTION:Baby & Me storytime for infants (registration required) at Nort
+ hside Branch. Registration required.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261223-1115-northside@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261223T111500
+DTEND;TZID=America/Los_Angeles:20261223T120000
+SUMMARY:Toddler Playdate (northside)
+LOCATION:Northside Branch Library\, 695 Moreland Way\, Santa Clara CA 95054
+DESCRIPTION:Toddler playdate at Northside Branch Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261223-1900-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261223T190000
+DTEND;TZID=America/Los_Angeles:20261223T193000
+SUMMARY:Goodnight Storytime (cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
+DESCRIPTION:Evening goodnight storytime for families at Cupertino Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261224-1030-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261224T103000
+DTEND;TZID=America/Los_Angeles:20261224T110000
+SUMMARY:Baby Storytime (cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
+DESCRIPTION:Baby storytime at Cupertino Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261226-1100-cupertino@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261226T110000
+DTEND;TZID=America/Los_Angeles:20261226T113000
+SUMMARY:Family Storytime (cupertino)
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino CA 95014
+DESCRIPTION:Saturday family storytime at Cupertino Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261226-1100-milpitas@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261226T110000
+DTEND;TZID=America/Los_Angeles:20261226T113000
+SUMMARY:Family Storytime (milpitas)
+LOCATION:Milpitas Library\, 160 N Main St\, Milpitas CA 95035
+DESCRIPTION:Saturday family storytime at Milpitas Library.
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lib-kids-20261226-1100-saratoga@playground.local
+DTSTAMP:20261207T141249Z
+DTSTART;TZID=America/Los_Angeles:20261226T110000
+DTEND;TZID=America/Los_Angeles:20261226T113000
+SUMMARY:Family Storytime (saratoga)
+LOCATION:Saratoga Library\, 13650 Saratoga Ave\, Saratoga CA 95070
+DESCRIPTION:Saturday family storytime at Saratoga Library.
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 END:VEVENT
